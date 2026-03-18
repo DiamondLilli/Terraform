@@ -21,7 +21,7 @@ resource "docker_container" "nginx_container" {
 
   ports {
     internal = 80
-    external = 8081   # ⚠️ CHANGED PORT
+    external = 8081 # ⚠️ CHANGED PORT
   }
 }
 
